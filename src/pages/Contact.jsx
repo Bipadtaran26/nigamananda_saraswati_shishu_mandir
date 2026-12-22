@@ -283,7 +283,7 @@ async function handleSubmit(e) {
                 </div>
                 <div>
                   <h3>School Address</h3>
-                  <p>School address will be updated soon.</p>
+                  <p>7C43+H26, Baratar, Sundradi, West Bengal 723102</p>
                 </div>
               </div>
 
@@ -293,7 +293,7 @@ async function handleSubmit(e) {
                 </div>
                 <div>
                   <h3>Phone Number</h3>
-                  <p>School phone number will be updated soon.</p>
+                  <p>+919932836458</p>
                 </div>
               </div>
 

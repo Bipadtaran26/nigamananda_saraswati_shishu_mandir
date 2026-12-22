@@ -331,44 +331,44 @@ function About() {
               </div>
 
               <div className="teacher-card">
-                <img src="" alt="Rahul Das" />
+                <img src="" alt="Suchitra Mahato" />
                 <div className="teacher-info">
-                  <h3>Rahul Das</h3>
+                  <h3>Suchitra Mahato</h3>
                   <p>Assistant Teacher</p>
                 </div>
               </div>
 
-              <div className="teacher-card">
+              {/* <div className="teacher-card">
                 <img src="" alt="Priya Roy" />
                 <div className="teacher-info">
                   <h3>Priya Roy</h3>
                   <p>Primary Teacher</p>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="teacher-card">
+              {/* <div className="teacher-card">
                 <img src="" alt="Sneha Ghosh" />
                 <div className="teacher-info">
                   <h3>Sneha Ghosh</h3>
                   <p>Assistant Teacher</p>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="teacher-card">
+              {/* <div className="teacher-card">
                 <img src="" alt="Amit Kumar" />
                 <div className="teacher-info">
                   <h3>Amit Kumar</h3>
                   <p>Primary Teacher</p>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="teacher-card">
+              {/* <div className="teacher-card">
                 <img src="" alt="Moumita Sen" />
                 <div className="teacher-info">
                   <h3>Moumita Sen</h3>
                   <p>Pre-Primary Teacher</p>
                 </div>
-              </div>
+              </div> */}
 
             </div>
           </div>

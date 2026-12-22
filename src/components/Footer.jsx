@@ -1,12 +1,15 @@
-
 import { Link } from "react-router-dom";
 import {
-   MapPin,
+  MapPin,
   Phone,
   Mail
 } from "lucide-react";
 
 function Footer() {
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    "7C43+H26, Baratar, Sundradi, West Bengal 723102"
+  )}`;
+
   return (
     <>
       <style>{`
@@ -83,9 +86,22 @@ function Footer() {
           line-height: 1.6;
         }
 
+        .footer-contact a {
+          display: inline;
+          margin-bottom: 0;
+          padding-left: 0;
+        }
+
+        .footer-contact a:hover {
+          color: #fbbf24;
+          padding-left: 0;
+          text-decoration: underline;
+        }
+
         .footer-contact svg {
           color: #fbbf24;
           flex-shrink: 0;
+          margin-top: 2px;
         }
 
         .footer-social {
@@ -132,8 +148,6 @@ function Footer() {
 
           <div>
             <div className="footer-brand">
-              
-
               <h2>Nigamananda Saraswati<br />Shishu Mandir</h2>
             </div>
 
@@ -144,13 +158,9 @@ function Footer() {
             </p>
 
             <div className="footer-social">
-             <div className="footer-social">
-  <a href="https://facebook.com" target="_blank" rel="noreferrer">
-    f
-  </a>
- 
-</div>
-             
+              <a href="https://facebook.com" target="_blank" rel="noreferrer">
+                f
+              </a>
             </div>
           </div>
 
@@ -167,7 +177,9 @@ function Footer() {
 
             <p>
               <MapPin size={19} />
-              <span>School address will be updated soon.</span>
+              <a href={mapsUrl} target="_blank" rel="noopener noreferrer">
+                7C43+H26, Baratar, Sundradi, West Bengal 723102
+              </a>
             </p>
 
             <p>

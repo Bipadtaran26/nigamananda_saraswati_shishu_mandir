@@ -1,7 +1,7 @@
-
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, GraduationCap } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import schoolLogo from "/images/logo.png"; 
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -32,7 +32,7 @@ function Navbar() {
         .navbar-container {
           max-width: 1200px;
           margin: auto;
-          padding: 14px 24px;
+          padding: 10px 24px;
           display: flex;
           justify-content: space-between;
           align-items: center;
@@ -45,15 +45,12 @@ function Navbar() {
           text-decoration: none;
         }
 
-        .logo-icon {
-          width: 48px;
-          height: 48px;
-          background: #16834a;
-          color: white;
-          border-radius: 12px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+        .logo-img {
+          width: 56px;
+          height: 56px;
+          object-fit: contain;
+          border-radius: 50%;
+          display: block;
         }
 
         .school-name h2 {
@@ -116,9 +113,9 @@ function Navbar() {
             font-size: 9px;
           }
 
-          .logo-icon {
-            width: 42px;
-            height: 42px;
+          .logo-img {
+            width: 46px;
+            height: 46px;
           }
 
           .menu-toggle {
@@ -153,13 +150,15 @@ function Navbar() {
         <div className="navbar-container">
 
           <Link to="/" className="school-logo">
-            <div className="logo-icon">
-              <GraduationCap size={30} />
-            </div>
+            <img
+              src={schoolLogo}
+              alt="Nigamananda Saraswati Shishu Mandir Logo"
+              className="logo-img"
+            />
 
             <div className="school-name">
               <h2>Nigamananda Saraswati Shishu Mandir</h2>
-              <p></p>
+              
             </div>
           </Link>
 
